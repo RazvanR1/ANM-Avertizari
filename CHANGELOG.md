@@ -1,0 +1,8 @@
+# Changelog
+
+## 0.1.0
+
+- First version: general warnings and nowcasting from meteoromania.ro, county + optional locality,
+  mountain/depression zones checked against the home location, active/next/nowcasting code sensors,
+  one binary sensor per phenomenon, `anm_avertizare_noua` event and event entity, diagnostics,
+  English and Romanian.

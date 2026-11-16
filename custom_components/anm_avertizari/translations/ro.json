@@ -1,0 +1,107 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Avertizări ANM",
+        "description": "Avertizările meteo oficiale ANM pentru un județ.",
+        "data": {
+          "county": "Județ",
+          "locality": "Localitate (opțional)",
+          "location": "Locația casei"
+        },
+        "data_description": {
+          "locality": "Pentru nowcasting: primești doar avertizările care o numesc. Lasă gol pentru tot județul.",
+          "location": "Folosită pentru zonele de munte/depresiune din avertizările generale."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Locul acesta e deja configurat."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Setări",
+        "data": {
+          "locality": "Localitate (opțional)",
+          "location": "Locația casei"
+        },
+        "data_description": {
+          "locality": "Pentru nowcasting: primești doar avertizările care o numesc. Lasă gol pentru tot județul.",
+          "location": "Folosită pentru zonele de munte/depresiune din avertizările generale."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cod_activ": {
+        "name": "Cod activ",
+        "state": {
+          "verde": "Verde",
+          "galben": "Galben",
+          "portocaliu": "Portocaliu",
+          "rosu": "Roșu"
+        }
+      },
+      "cod_urmator": {
+        "name": "Cod următor",
+        "state": {
+          "verde": "Verde",
+          "galben": "Galben",
+          "portocaliu": "Portocaliu",
+          "rosu": "Roșu"
+        }
+      },
+      "nowcasting": {
+        "name": "Nowcasting",
+        "state": {
+          "verde": "Verde",
+          "galben": "Galben",
+          "portocaliu": "Portocaliu",
+          "rosu": "Roșu"
+        }
+      }
+    },
+    "binary_sensor": {
+      "vant": {
+        "name": "Vânt"
+      },
+      "ploi": {
+        "name": "Ploi"
+      },
+      "ninsoare": {
+        "name": "Ninsoare"
+      },
+      "polei": {
+        "name": "Polei"
+      },
+      "canicula": {
+        "name": "Caniculă"
+      },
+      "ger": {
+        "name": "Ger"
+      },
+      "ceata": {
+        "name": "Ceață"
+      },
+      "furtuna": {
+        "name": "Furtună"
+      }
+    },
+    "event": {
+      "avertizare_noua": {
+        "name": "Avertizare nouă",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "general": "Avertizare generală",
+              "nowcasting": "Nowcasting"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ANM warnings",
+        "description": "Official ANM (Romania) weather warnings for a county.",
+        "data": {
+          "county": "County",
+          "locality": "Locality (optional)",
+          "location": "Home location"
+        },
+        "data_description": {
+          "locality": "For nowcasting: only warnings that name it. Leave empty for the whole county.",
+          "location": "Used for the mountain/depression zones of the general warnings."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This place is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Settings",
+        "data": {
+          "locality": "Locality (optional)",
+          "location": "Home location"
+        },
+        "data_description": {
+          "locality": "For nowcasting: only warnings that name it. Leave empty for the whole county.",
+          "location": "Used for the mountain/depression zones of the general warnings."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cod_activ": {
+        "name": "Active code",
+        "state": {
+          "verde": "Green",
+          "galben": "Yellow",
+          "portocaliu": "Orange",
+          "rosu": "Red"
+        }
+      },
+      "cod_urmator": {
+        "name": "Next code",
+        "state": {
+          "verde": "Green",
+          "galben": "Yellow",
+          "portocaliu": "Orange",
+          "rosu": "Red"
+        }
+      },
+      "nowcasting": {
+        "name": "Nowcasting",
+        "state": {
+          "verde": "Green",
+          "galben": "Yellow",
+          "portocaliu": "Orange",
+          "rosu": "Red"
+        }
+      }
+    },
+    "binary_sensor": {
+      "vant": {
+        "name": "Wind"
+      },
+      "ploi": {
+        "name": "Rain"
+      },
+      "ninsoare": {
+        "name": "Snow"
+      },
+      "polei": {
+        "name": "Black ice"
+      },
+      "canicula": {
+        "name": "Heat wave"
+      },
+      "ger": {
+        "name": "Frost"
+      },
+      "ceata": {
+        "name": "Fog"
+      },
+      "furtuna": {
+        "name": "Thunderstorm"
+      }
+    },
+    "event": {
+      "avertizare_noua": {
+        "name": "New warning",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "general": "General warning",
+              "nowcasting": "Nowcasting"
+            }
+          }
+        }
+      }
+    }
+  }
+}
