@@ -4,9 +4,12 @@ from __future__ import annotations
 
 from typing import Any
 
+from homeassistant.components.diagnostics import async_redact_data
 from homeassistant.core import HomeAssistant
 
 from .coordinator import AnmConfigEntry
+
+TO_REDACT = {"locality", "location"}
 
 
 async def async_get_config_entry_diagnostics(
@@ -14,14 +17,12 @@ async def async_get_config_entry_diagnostics(
 ) -> dict[str, Any]:
     coordinator = entry.runtime_data
     state = coordinator.data
-    lat, lon = coordinator.location
-    return {
+    return async_redact_data({
         "county": coordinator.county,
         "locality": coordinator.locality,
-        # Rounded: enough to tell which zone matched, not the exact house.
-        "location": [round(lat, 2), round(lon, 2)] if lat is not None and lon is not None else None,
+        "location": coordinator.location,
         "level_now": state.level_now,
         "level_next": state.level_next,
         "matches": [m.as_dict() for m in state.matches],
         "source": coordinator.diagnostics(),
-    }
+    }, TO_REDACT)

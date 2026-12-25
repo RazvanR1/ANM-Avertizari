@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- The integration has an icon
+- The diagnostics file no longer contains your locality and location
+
 ## 0.1.1
 
 - The release now comes as a zip file, so GitHub can count the downloads. Nothing else changes.
