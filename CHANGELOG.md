@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The release now comes as a zip file, so GitHub can count the downloads. Nothing else changes.
+
 ## 0.1.0
 
 - First version: general warnings and nowcasting from meteoromania.ro, county + optional locality,

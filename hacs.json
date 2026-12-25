@@ -2,5 +2,7 @@
   "name": "ANM Avertizări",
   "homeassistant": "2025.6.0",
   "render_readme": true,
-  "country": ["RO"]
+  "country": ["RO"],
+  "zip_release": true,
+  "filename": "anm_avertizari.zip"
 }
