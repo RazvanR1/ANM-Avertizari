@@ -5,6 +5,7 @@
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
 [![Tests](https://github.com/RazvanR1/ANM-Avertizari/actions/workflows/tests.yml/badge.svg)](https://github.com/RazvanR1/ANM-Avertizari/actions/workflows/tests.yml)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/razvanr1)
+[![Revolut](https://img.shields.io/badge/Revolut-support-191C1F?logo=revolut&logoColor=white)](https://revolut.me/mirceah6ec)
 
 **The official weather warnings of the Romanian National Meteorological Administration (ANM),
 for your county and your house – including the short-term _nowcasting_ warnings.** No account,
